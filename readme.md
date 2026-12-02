@@ -5,7 +5,7 @@ flowchart LR
 
 A@{ shape: circle, label: "Mulai"}
 B@{ shape: lean-l, label: "r"}
-C@{ shape: diamond, label: "%7 == 0"}
+C@{ shape: diamond, label: "(r % 7) == 0"}
 D@{ shape: rect, label: "phi = 22/7"}
 E@{ shape: rect, label: "phi = 3,14"}
 F@{ shape: rect, label: "luas = phi x r^2"}
