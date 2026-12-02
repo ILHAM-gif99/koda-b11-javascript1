@@ -8,7 +8,7 @@ if (r % 7 === 0) {
 }
 
 const luas = phi * r * r
-const keliling = 2 * phi * r
-
 console.log(luas)
+
+const keliling = 2 * phi * r
 console.log(keliling)
