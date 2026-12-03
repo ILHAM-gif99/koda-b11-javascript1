@@ -21,5 +21,9 @@ const lingkaran = {
         console.log(this.keliling(), this.luas())
     }
 }
+lingkaran.r = 7
+lingkaran.tampilkan()
 lingkaran.r = 10
+lingkaran.tampilkan()
+lingkaran.r = 15
 lingkaran.tampilkan()
