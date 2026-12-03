@@ -1,4 +1,4 @@
-const lingkaran = {
+const circle = {
     r : 49,
     phi : 0,
     pi : function(){
@@ -9,21 +9,21 @@ const lingkaran = {
         )
         return this.phi
     },
-    keliling : function(){
+    circumference : function(){
         this.pi()
         return 2*this.phi*this.r
     },
-    luas : function(){
+    area : function(){
         this.pi()
         return this.phi*this.r*this.r
     },
-    tampilkan : function(){
-        console.log(this.keliling(), this.luas())
+    show : function(){
+        console.log(this.circumference(), this.area())
     }
 }
-lingkaran.r = 7
-lingkaran.tampilkan()
-lingkaran.r = 10
-lingkaran.tampilkan()
-lingkaran.r = 15
-lingkaran.tampilkan()
+circle.r = 7
+circle.show()
+circle.r = 10
+circle.show()
+circle.r = 15
+circle.show()
