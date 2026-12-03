@@ -1,21 +1,26 @@
-function calculateArea(r){
-    let phi 
-    if(r % 7 === 0){
-        phi = 22/7
-    } else (
-        phi = 3.14
-    )
-    return phi*r*r
+const lingkaran = {
+    r : 49,
+    keliling : function(){
+        let phi 
+        if(this.r % 7 === 0){
+            phi = 22/7
+        } else (
+            phi = 3.14
+        )
+        return 2*phi*this.r
+    },
+    luas : function(){
+        let phi 
+        if(this.r % 7 === 0){
+            phi = 22/7
+        } else (
+            phi = 3.14
+        )
+        return phi*this.r*this.r
+    },
+    tampilkan : function(){
+        console.log(this.keliling(), this.luas())
+    }
 }
-console.log(calculateArea(7))
-
-function calculateCircumference(r){
-    let phi
-    if(r % 7 === 0){
-        phi = 22/7
-    } else (
-        phi = 3.14
-    )
-    return 2*phi*r
-}
-console.log(calculateCircumference(10))
+lingkaran.r = 10
+lingkaran.tampilkan()
