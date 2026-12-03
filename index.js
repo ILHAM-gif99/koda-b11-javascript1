@@ -1,29 +1,22 @@
-const circle = {
-    r : 49,
-    phi : 0,
-    pi : function(){
-        if(this.r % 7 === 0){
-            this.phi = 22/7
-        } else (
-            this.phi = 3.14
-        )
-        return this.phi
-    },
-    circumference : function(){
-        this.pi()
-        return 2*this.phi*this.r
-    },
-    area : function(){
-        this.pi()
-        return this.phi*this.r*this.r
-    },
-    show : function(){
-        console.log(this.circumference(), this.area())
+function calculate(r, callback){
+    let phi = 0
+    if(r % 7 === 0){
+        phi = 22/7
+    }else{
+        phi = 3.14
     }
+    console.log(callback(r, phi))
 }
-circle.r = 7
-circle.show()
-circle.r = 10
-circle.show()
-circle.r = 15
-circle.show()
+
+function circleArea(r, phi){
+    const area = phi*r*r
+    return area
+}
+
+function circleCircumference(r, phi){
+    const circum = 2*phi*r
+    return circum
+}
+
+calculate(10, circleArea)
+calculate(7, circleCircumference)
