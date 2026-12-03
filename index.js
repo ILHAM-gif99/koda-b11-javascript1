@@ -1,4 +1,5 @@
 function calculateArea(r){
+    let phi 
     if(r % 7 === 0){
         phi = 22/7
     } else (
@@ -9,6 +10,7 @@ function calculateArea(r){
 console.log(calculateArea(7))
 
 function calculateCircumference(r){
+    let phi
     if(r % 7 === 0){
         phi = 22/7
     } else (
@@ -16,4 +18,4 @@ function calculateCircumference(r){
     )
     return 2*phi*r
 }
-console.log(calculateCircumference(5))
+console.log(calculateCircumference(10))
