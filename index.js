@@ -1,4 +1,4 @@
-function hitungLuas(r){
+function calculateArea(r){
     if(r % 7 === 0){
         phi = 22/7
     } else (
@@ -6,9 +6,9 @@ function hitungLuas(r){
     )
     return phi*r*r
 }
-console.log(hitungLuas(7))
+console.log(calculateArea(7))
 
-function hitungKeliling(r){
+function calculateCircumference(r){
     if(r % 7 === 0){
         phi = 22/7
     } else (
@@ -16,4 +16,4 @@ function hitungKeliling(r){
     )
     return 2*phi*r
 }
-console.log(hitungKeliling(5))
+console.log(calculateCircumference(5))
