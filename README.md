@@ -27,5 +27,6 @@ I --> J
 ### DESKRIPTIF
 1. membuat variable lingkaran dengan type data object
 2. Membuat object  dengan key r
+3. Membuat key phi
 kemudian membuat method keliling untuk menghitung keliling dan Method luas untuk menghitung luas
 3. membuat object tampilkan untuk menampilkan hasil dari perhitungan keliling dan luas
